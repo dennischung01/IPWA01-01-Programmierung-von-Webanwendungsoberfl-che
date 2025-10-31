@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kleiderspenden Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!-- Navbar -->
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="krisengebiete.html">KRISENGEBIETE</a></li>
+                    <li><a href="spenden.html">SPENDEN</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+<!-- Hero Section -->
+ <section class="krisengebiete">
+    <h1>Krisengebiete</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipiscing elit.</p>
+
+    <div class="row">
+        <div class="land-col">
+            <a href="https://www.friedensbildung-bw.de/sudan-krieg"> <img src="images/Sudan.webp" height="200" alt="Sudan"></a>
+                <h3>Sudan</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+        </div>
+        <div class="land-col">
+            <a href="https://www.friedensbildung-bw.de/ukraine-krieg"> <img src="images/Ukraine.jpeg" height="200" alt="Ukraine"></a>
+                <h3>Ukraine</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+        </div>
+        <div class="land-col">
+            <a href="https://www.bbc.com/news/articles/cge223y2e9eo"> <img src="images/Philippines.jpg" height="200" alt="Philippines"></a>
+                <h3>Philippines</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+        </div>
+        <div class="land-col">
+            <a href="https://www.friedensbildung-bw.de/israel-nahostkonflikt"> <img src="images/Gaza.jpg" height="200" alt="Gaza-Streifen"></a>
+                <h3>Gaza-Streifen</h3>
+                <p>Lorem ipsum dolor sit amet consectetur adipiscing elit. Sit amet consectetur adipiscing elit quisque faucibus ex. Adipiscing elit quisque faucibus ex sapien vitae pellentesque.</p>
+        </div>
+    </div>
+
+</section>
+</section>
+
+<!-- Footer -->
+
+<footer>
+    <div class="footer-con">
+        <div class="icons">
+            <a href="https://www.facebook.com/"> <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/"> <i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/"> <i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/"> <i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/"> <i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="https://www.friedensbildung-bw.de/">NEWS</a></li>
+                <li><a href="about.html">KONTAKT</a></li>
+                <li><a href="about.html">UNSER TEAM</a></li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="footer-bot">
+        <p>
+            <ul>
+                <li>&copy; 2025 einfach Kleiderspenden</li>
+                <li>Burger Str. 10</li>
+                <li>20249 Hamburg</li>
+                <li>Telefon: +49 (0) 40 300 51 701</li>
+                <li>Email: info@einfach-kleiderspenden.de</li>
+            
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+            </ul>
+        </p>
+    </div>
+</footer>
+
+<!-----JavaScript for Toggle Menu-----> 
+<script>
+
+var navLinks = document.getElementById("navLinks");
+function showMenu() {
+    navLinks.style.right = "0";
+}
+function hideMenu() {
+    navLinks.style.right = "-200px";
+}
+</script>
+
+</body>
+</html>
+

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kleiderspenden Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!-- Navbar -->
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="krisengebiete.html">KRISENGEBIETE</a></li>
+                    <li><a href="spenden.html">SPENDEN</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+<!-- Hero Section -->
+ <h1>Impressum</h1>
+<section class="impressum-section">
+    <h2>Angaben gemäß § 5 TMG</h2>
+    <p><strong>einfach Kleiderspenden</strong><br>
+      Projekt „Kleiderspenden-Portal“<br>
+      Burger Str. 10<br>
+      20249 Hamburg<br>
+      Deutschland
+    </p>
+
+    <p><strong>Vertreten durch:</strong><br>
+      Lorem, ipsum.
+    </p>
+
+    <h2>Kontakt</h2>
+    <p>
+      Telefon: +49 (0) 40 300 51 701<br>
+      E-Mail: info@einfachkleiderspenden.de<br>
+      Webseite: <a href="http://127.0.0.1:5500/index.html">Lorem.</a>
+    </p>
+
+    <h2>Registereintrag</h2>
+    <p>
+      Eintragung im Handelsregister.<br>
+      Registergericht: Amtsgericht Hamburg<br>
+      Registernummer: Lorem. 123456
+    </p>
+
+    <h2>Umsatzsteuer-ID</h2>
+    <p>
+      Umsatzsteuer-Identifikationsnummer gemäß § 27 a UStG:<br>
+      DE 123456789
+    </p>
+
+    <h2>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV</h2>
+    <p>
+      Lorem, ipsum.<br>
+      Adresse wie oben
+    </p>
+
+    <h2>Haftungsausschluss</h2>
+    <p><strong>Haftung für Inhalte:</strong><br>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus, tenetur molestias provident rem sunt natus recusandae numquam beatae aperiam! Cum nobis possimus commodi a harum, vero eaque velit nihil perferendis?
+    </p>
+    <p><strong>Haftung für Links:</strong><br>
+      Lorem, ipsum dolor sit amet consectetur adipisicing elit. Deserunt minus fuga, earum quos omnis corporis vel, architecto molestiae reprehenderit impedit nemo libero necessitatibus ipsam doloribus perferendis nesciunt hic. Totam, est?
+    </p>
+    <p><strong>Urheberrecht:</strong><br>
+      Lorem ipsum dolor, sit amet consectetur adipisicing elit. Necessitatibus, perspiciatis recusandae. Culpa rerum officia esse ratione quam laboriosam eaque harum maxime odit? Ratione necessitatibus unde rerum voluptas perferendis repellat natus?
+    </p>
+
+    <h2>Datenschutz</h2>
+    <p>
+      Informationen zur Erhebung und Verarbeitung personenbezogener Daten finden Sie in unserer 
+      <a href="datenschutz.html">Datenschutzerklärung</a>.
+    </p>
+  </section>
+<!-- Footer -->
+
+<footer>
+    <div class="footer-con">
+        <div class="icons">
+            <a href="https://www.facebook.com/"> <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/"> <i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/"> <i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/"> <i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/"> <i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="https://www.friedensbildung-bw.de/">NEWS</a></li>
+                <li><a href="about.html">KONTAKT</a></li>
+                <li><a href="about.html">UNSER TEAM</a></li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="footer-bot">
+        <p>
+            <ul>
+                <li>&copy; 2025 einfach Kleiderspenden</li>
+                <li>Burger Str. 10</li>
+                <li>20249 Hamburg</li>
+                <li>Telefon: +49 (0) 40 300 51 701</li>
+                <li>Email: info@einfach-kleiderspenden.de</li>
+            
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+            </ul>
+        </p>
+    </div>
+</footer>
+
+<!-----JavaScript for Toggle Menu-----> 
+<script>
+
+var navLinks = document.getElementById("navLinks");
+function showMenu() {
+    navLinks.style.right = "0";
+}
+function hideMenu() {
+    navLinks.style.right = "-200px";
+}
+</script>
+
+</body>
+</html>
+

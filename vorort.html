@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kleiderspenden Website</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+</head>
+<body>
+<!-- Navbar -->
+    <section class="header">
+        <nav>
+            <a href="index.html"><img src="images/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="krisengebiete.html">KRISENGEBIETE</a></li>
+                    <li><a href="spenden.html">SPENDEN</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+<!-- Hero Section -->
+<section class="container">
+    <h1>Spendenformular - Übergabe an der Geschäftsstelle</h1>
+
+    <hr>
+
+    <form class="form" id="userform">
+
+        <div class="input-box">
+            <label>Vollständiger Name</label>
+            <input type="text" id="name" required>
+        </div>
+        <div class="input-box">
+            <label>E-Mail</label>
+            <input type="email" id="email" required>
+        </div>
+
+        <div class="column">
+            <div class="input-box">
+            <label>Telefon (optional)</label>
+            <input type="number" id="number1">
+        </div>
+        <div class="input-box">
+            <label>Handynummer (optional)</label>
+            <input type="number" id="number2">
+        </div>
+        </div>
+
+        <hr>
+         <h2>Art der Kleidung</h2>
+        <div class="kleidung">
+            
+            <div class="kleidung-option">
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Oberbekleidung" >
+                    <label for="check-oberbekleidung">Oberbekleidung</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Hosen">
+                    <label for="check-hosen">Hosen</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Jacken & Mäntel">
+                    <label for="check-jackenmantel">Jacken & Mäntel</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Kleider & Röcke" >
+                    <label for="check-kleiderrocke">Kleider & Röcke</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Schuhe">
+                    <label for="check-schuhe">Schuhe</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Accessoires">
+                    <label for="check-accessoires">Accessoires</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Babykleidung">
+                    <label for="check-babykleidung">Babykleidung</label>
+                </div>
+                <div class="kleidung">
+                    <input type="checkbox" name="kleidungsart" value="Sonstiges">
+                    <label for="check-sonstiges">Sonstiges</label>
+                </div>
+                
+            </div>
+        </div>
+
+        <hr>
+            
+         <div class="krisenland">
+            <h2>In welches Krisenland möchten Sie spenden?</h2>
+            <div class="land-option">
+                <div class="land">
+                    <input type="radio" id="check-sudan" name="land" value="Sudan" required>
+                    <label for="check-sudan">Sudan</label>
+                </div>
+                <div class="land">
+                    <input type="radio" id="check-ukraine" name="land" value="Ukraine">
+                    <label for="check-ukraine">Ukraine</label>
+                </div>
+                <div class="land">
+                    <input type="radio" id="check-philippines" name="land" value="Philippines">
+                    <label for="check-philippines">Philippines</label>
+                </div>
+                <div class="land">
+                    <input type="radio" id="check-gaza" name="land" value="Gaza-Streifen">
+                    <label for="check-gaza">Gaza-Streifen</label>
+                </div>
+            </div>
+         </div>
+
+         <button type="submit">Absenden</button>
+    </form>
+</section>
+</section>
+<!-- Footer -->
+
+<footer>
+    <div class="footer-con">
+        <div class="icons">
+            <a href="https://www.facebook.com/"> <i class="fa-brands fa-facebook"></i></a>
+            <a href="https://www.instagram.com/"> <i class="fa-brands fa-instagram"></i></a>
+            <a href="https://x.com/"> <i class="fa-brands fa-twitter"></i></a>
+            <a href="https://www.linkedin.com/"> <i class="fa-brands fa-linkedin"></i></a>
+            <a href="https://www.youtube.com/"> <i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <div class="footer-nav">
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="https://www.friedensbildung-bw.de/">NEWS</a></li>
+                <li><a href="about.html">KONTAKT</a></li>
+                <li><a href="about.html">UNSER TEAM</a></li>
+            </ul>
+        </div>
+        
+    </div>
+
+    <div class="footer-bot">
+        <p>
+            <ul>
+                <li>&copy; 2025 einfach Kleiderspenden</li>
+                <li>Burger Str. 10</li>
+                <li>20249 Hamburg</li>
+                <li>Telefon: +49 (0) 40 300 51 701</li>
+                <li>Email: info@einfach-kleiderspenden.de</li>
+            
+                <li><a href="impressum.html">Impressum</a></li>
+                <li><a href="datenschutz.html">Datenschutz</a></li>
+            </ul>
+        </p>
+    </div>
+</footer>
+
+<!-----JavaScript-----> 
+<script>
+
+// Toggle Menu
+var navLinks = document.getElementById("navLinks");
+function showMenu() {
+    navLinks.style.right = "0";
+}
+function hideMenu() {
+    navLinks.style.right = "-200px";
+}
+
+// formular speichern
+document.getElementById("userform").addEventListener("submit", function(e) {
+      e.preventDefault();
+
+// Datum und Uhrzeit
+const now = new Date();
+const datum = now.toLocaleDateString("de-DE");
+const zeit = now.toLocaleTimeString("de-DE");
+
+// Standort abrufen
+if (navigator.geolocation) {
+        navigator.geolocation.getCurrentPosition(success, error);
+      } else {
+        alert("Geolocation wird von deinem Browser nicht unterstützt.");
+        saveData(null);
+      }
+
+function success(position) {
+        const location = {
+          latitude: position.coords.latitude,
+          longitude: position.coords.longitude
+        };
+        saveData(location);
+      }
+
+      function error() {
+        alert("Standort konnte nicht ermittelt werden.");
+        saveData(null);
+      }
+
+// Check-box
+    const kleidungsart = Array.from(document.querySelectorAll('input[name="kleidungsart"]:checked')).map(cb => cb.value);
+
+// Daten speichern in localstorage      
+function saveData(location) {
+        const userData = {
+          name: document.getElementById("name").value,
+          email: document.getElementById("email").value,
+          number1: document.getElementById("number1").value,
+          number2: document.getElementById("number2").value,
+          land: document.querySelector('input[name="land"]:checked')?.value || "",
+          kleidungsart,
+          datum,
+          zeit, 
+          location
+        };
+
+        localStorage.setItem("userData", JSON.stringify(userData));
+        window.location.href = "bestatigung2.html";
+      }
+    });
+
+
+</script>
+
+</body>
+</html>

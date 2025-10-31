@@ -1,0 +1,575 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'kumbh Sans', sans-serif;
+}
+
+.header {
+    background: white;
+    min-height: 100vh;
+    width: 100%;
+    background-position: center;
+    background-size: cover;
+    position: relative;
+}
+
+nav{
+    display: flex;
+    padding: 2% 6%;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav img{
+    width: 150px;
+}
+
+.nav-links{
+    flex: 1;
+    text-align: right;
+}
+
+.nav-links ul li {
+    list-style: none;
+    display: inline-block;
+    padding: 8px 12px;
+    position: relative;
+}
+
+.nav-links ul li a{
+    color: black;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.nav-links ul li::after{
+    content: '';
+    width: 0%;
+    height: 2px;
+    background: #63af38;
+    display: block;
+    margin: auto;
+    transition: 0.5s;
+}
+
+.nav-links ul li:hover::after{
+    width: 100%;
+}
+
+.text-box{
+    width: 90%;
+    color: black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%,-50%);
+    text-align: center;
+}
+
+.text-box h1{
+    font-size: 62px;
+}
+
+.text-box p{
+    margin: 10px 0 40px;
+    font-size: 20px;
+    color: black;
+}
+
+.hero-btn{
+    display: inline-block;
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 12px 34px;
+    font-size: 13px;
+    background: transparent;
+    position: relative;
+    cursor: pointer;
+}
+
+.hero-btn:hover{
+    border: 1px solid #63af38;
+    background: #63af38;
+    transition: 1s;
+}
+
+nav .fa {
+    display: none;
+}
+
+@media(max-width: 700px) {
+  
+    .text-box h1 {
+        font-size: 30px;
+    }
+    .text-box p{
+        font-size: 12px;
+    }
+    .aboutus h1{
+        font-size: 20px;
+    }
+    .aboutus p{
+        font-size: 12px;
+    }
+    .krisengebiete h1{
+        font-size: 30px;
+    }
+    .krisengebiete p{
+        font-size: 12px; 
+    }
+    .spenden h1{
+        font-size: 30px;
+    }
+    .spenden p{
+        font-size: 12px;
+    }
+    .container h1{
+        font-size: 30px;
+    }
+    .container .form h2{
+        font-size: 20px;
+    }
+    .container .form label{
+        font-size: 15px;
+    }
+
+    .impressum-section h2{
+        font-size: 20px;
+    }
+    .impressum-section p{
+        font-size: 12px;
+    }
+    .datenschutz h2{
+        font-size: 20px;
+    }
+    .datenschutz p{
+        font-size: 12px;
+    }
+    .datenschutz ul li{
+        font-size: 12px;
+    }
+
+    .nav-links ul li {
+        display: block;
+    }
+    .nav-links {
+        position: absolute;
+        background: #63af38;
+        height: 100vh;
+        width: 200px;
+        top: 0;
+        right: -200px;
+        text-align: left;
+        z-index: 2 ;
+        transition: 1s;
+    }
+
+    nav .fa{
+        display: block;
+        color: black;
+        margin: 10px;
+        font-size: 22px;
+        cursor: pointer;
+    }
+    .nav-links ul{
+        padding: 30px;
+    }
+    .footer-nav ul{
+        flex-direction: column;
+
+    }
+    .footer-bot ul{
+        flex-direction: column;
+        list-style: none;
+    }
+    .footer-nav ul li{
+        width: 100%;
+        text-align: center;
+        margin: 10px;
+
+    }
+}
+
+/* aboutus */
+
+.aboutus {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+h1{
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+}
+.aboutus h1{
+    font-size: 42px;
+    font-weight: bold;
+    text-align: center;
+}
+
+p{
+    color: black;
+    font-size: 20px;
+    font-weight: 300;
+    line-height: 22px;
+    padding: 10px;
+
+}
+
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.aboutus-col {
+    flex-basis: 31%;
+    background: #65b636d3;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    transition: 0.5s;
+}
+
+h3{
+    text-align: center;
+    font-weight: 600;
+    margin: 10px 0;
+}
+
+@media(max-width:700px){
+    .row{
+        flex-direction: column;
+    }
+    .form :where(.land-option, .land) {
+        row-gap: 20px;
+    }
+    .form :where(.kleidung-option, .kleidung) {
+        row-gap: 20px;
+        display: grid;
+    }
+}
+
+/* Krisengebiete */
+
+.krisengebiete {
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+.krisengebiete h1{
+    font-size: 42px;
+}
+
+.land-col{
+    flex-basis: 22%;
+    border-radius: 10px;
+    margin-bottom: 5%;
+    position: relative;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+.land-col:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.5);
+}
+
+.land-col img{
+    width: 100%;
+    display: block;
+}
+
+/* Spenden */
+
+.spenden{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.spenden-col{
+    flex-basis: 31%;
+    margin-bottom: 5%;
+    padding: 20px 12px;
+    box-sizing: border-box;
+    margin: auto;
+}
+
+.spenden-col:hover{
+    box-shadow: 0 0 20px 0px rgba(0,0,0,0.5);
+}
+
+.spenden-col img{
+    width: 100%;
+    display: block;
+    border: 2px solid rgba(0,0,0);
+    border-radius: 10px;
+
+
+}
+
+.spenden-col p{
+    padding: 0;
+}
+
+.spenden-col h3{
+    margin-top: 16px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Footer */
+
+footer{
+    background-color: white;
+}
+
+.footer-con{
+    width: 100%;
+    text-align: center;
+    padding: 30px 0;
+}
+.icons .fa-brands{
+    color: #63af38;
+    margin: 0 13px;
+    cursor: pointer;
+    padding: 18px 0;
+}
+.footer-nav{
+    margin: 30px 0;
+    padding: 20px ;
+}
+
+.footer-nav ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+.footer-nav ul li a{
+    color: #111;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 1.3em;
+    opacity: 0.7;
+    transition: 0.5s;
+}
+
+.footer-nav ul li a:hover{
+    opacity: 1;
+    color: #63af38;
+}
+.footer-bot{
+    background-color: #000;
+    padding: 10px;
+    text-align: center;
+    color: white;
+}
+.footer-bot ul{
+    display: flex;
+    justify-content: center;
+}
+.footer-bot ul li{
+    margin: 13.5px;
+}
+.footer-bot p a{
+    color: white;
+    text-decoration: none;
+}
+.footer-bot p a:hover{
+    color: blue;
+}
+
+/* Formular */
+
+.container{
+    position: relative;
+    max-width: 600px;
+    width: 80%;
+    background: white;
+    border: 2px solid#63af38;
+    padding: 25px;
+    border-radius: 8px;
+    margin: auto;
+    padding-top: 15px;
+}
+.container h2{
+    font-size: 1.5rem;
+    font-weight: 500;
+    text-align: center;
+    font-weight: bold;
+}
+.container .form{
+    margin-top: 20px;
+}
+.form :where( .input-box input, .select-box){
+    position: relative;
+    height: 50px;
+    width: 100%;
+    outline: none;
+    font-size: 1rem;
+    margin-top: 8px;
+    margin-bottom: 8px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    padding-left: 5px;
+}
+.form .column{
+    display: flex;
+    column-gap: 15px;
+}
+.form :where(.land-option, .land){
+    display: flex;
+    align-items: center;
+    column-gap: 50px;
+    flex-wrap: wrap;
+}
+.form .land{
+    column-gap: 15px;
+}
+hr{
+    margin: 30px;
+}
+.form .land-option{
+    display: flex;
+    column-gap: 13px;
+    position: relative;
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.form .land input, .land label:hover{
+    cursor: pointer;
+}
+.select-box select{
+    height: 100%;
+    width: 90%;
+    outline: none;
+    border: none;
+    color: #707070;
+    font-size: 1rem;
+}
+.form .kleidung-option{
+    display: flex;
+    column-gap: 13px;
+    position: relative;
+    width: 100%;
+    justify-content: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    row-gap: 20px;
+}
+.form :where(.kleidung-option, .kleidung){
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+    flex-wrap: wrap;
+}
+.form button{
+    height: 55px;
+    width: 100%;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    margin-top: 30px;
+    border-radius: 6px;
+    font-weight: 400;
+    background-color: #63af38;
+}
+.form button:hover{
+    cursor: pointer;
+}
+
+/* Bestatigunsseite */
+
+#output {
+    position: relative;
+    max-width: 600px;
+    width: 80%;
+    background: white;
+    border: 2px solid#63af38;
+    padding: 25px;
+    border-radius: 8px;
+    margin: auto;
+    padding-top: 15px;
+}
+#output h1{
+    font-size: 42px;
+    font-weight: 600;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#output p {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    margin: 5px 0;
+    position: relative;
+    height: 20px;
+    width: 100%;
+    font-size: 1rem;
+}
+#output strong{
+    font-weight: bold;
+}
+
+/* Impressum */
+
+.impressum-section{
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    position: relative;
+    width: 80%;
+}
+.datenschutz{
+    max-width: 900px;
+    margin: 50px auto;
+    background: white;
+    padding: 20px 30px 50px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.3);
+    position: relative;
+    width: 80%;
+    font-size: 1rem;
+}
+.impressum-section h2 {
+      border-bottom: 2px solid #63af38;
+      padding-bottom: 5px;
+      color: black;
+      margin-top: 30px;
+    }
+.impressum-section p{
+    line-height: 1.6;
+}
+.impressum-section p strong{
+    font-weight: bold;
+}
+
+/* Datenschutz */
+
+.datenschutz h2 {
+      border-bottom: 2px solid #63af38;
+      padding-bottom: 5px;
+      color: black;
+      margin-top: 30px;
+    }
+.datenschutz p {
+      margin: 8px 0;
+      line-height: 1.6;
+
+    }
+.datenschutz ul{
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+    line-height: 1.6;
+}
